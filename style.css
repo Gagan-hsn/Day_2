@@ -1,0 +1,12 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+}
+
+#timetable {
+  padding-bottom: 50px;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+}
